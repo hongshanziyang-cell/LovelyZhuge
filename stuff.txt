@@ -1,0 +1,2 @@
+Hello Github from the treminal!
+This is lab05 step 3
